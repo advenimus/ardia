@@ -1561,8 +1561,8 @@
       "types": "packages/shell/src/generated/native.ts",
       "swift": "packages/shell/ios/ShellNative.swift",
       "sha256": {
-        "types": "c83de532deb029699533abd1469495403b5ab609888a03d347f81fff9d42c853",
-        "swift": "eb16f7e75fb5c2e64885210a13694fdc7f783cc7419954863f668d91e51b5077"
+        "types": "6e352e7179dc403c60ff0bf9641835ecee9cea57020c961fb70b784c53672183",
+        "swift": "00d98a046d11b531cb00df5df02b5495a82ed14776ffa025bff7903ad6038ca6"
       },
       "modules": {
         "ArdiaShell": {
@@ -2451,6 +2451,13 @@
               "args": [
                 "id"
               ],
+              "async": true,
+              "mac": "custom",
+              "desktop": "custom",
+              "windows": "absent"
+            },
+            "appIconOnBundle": {
+              "args": [],
               "async": true,
               "mac": "custom",
               "desktop": "custom",
